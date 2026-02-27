@@ -35,7 +35,20 @@ public abstract class Animal {
             this.peso = peso;
         }
     }
-
+    /**
+     * Constructor de la clase Animal.
+     * Crea un animal a partir de su código, fecha de nacimiento, sexo y peso.
+     *
+     * @param codigo código identificativo del animal. Debe estar formado por 5
+     * caracteres alfanuméricos en minúscula.
+     * @param fechaNacimiento fecha de nacimiento del animal en formato ISO
+     * (yyyy-MM-dd).
+     * @param sexo sexo del animal. Debe ser 'M' para hembra o 'H' para macho.
+     * @param peso peso del animal en kilogramos. Debe ser mayor que 0.
+     * @throws IllegalArgumentException si el código no tiene un formato válido,
+     * si la fecha no es válida, si el sexo no es correcto o si el peso no es
+     * mayor que 0.
+     */
     public String getCodigo() {
         return codigo;
     }
